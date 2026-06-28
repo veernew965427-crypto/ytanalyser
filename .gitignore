@@ -1,0 +1,7 @@
+node_modules/
+uploads/
+public/generated-thumbs/
+.env
+*.log
+npm-debug.log*
+.DS_Store
